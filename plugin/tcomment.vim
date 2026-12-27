@@ -39,6 +39,11 @@ if !exists("g:tcomment_opleader1")
     let g:tcomment_opleader1 = 'gc' "{{{2
 endif
 
+if !exists("g:tcomment_opleader_linewise")
+    " See |tcomment-operator|.
+    let g:tcomment_opleader_linewise = 'gC' "{{{2
+endif
+
 if !exists("g:tcomment_mapleader_uncomment_anyway")
     " See |tcomment-operator|.
     let g:tcomment_mapleader_uncomment_anyway = 'g<' "{{{2
@@ -211,6 +216,7 @@ for s:i in range(1, 9)
 endfor
 for s:i in range(1, 9)
     call s:MapOpPlug('gc' . s:i .'c', 'call tcomment#SetOption("count", '. s:i .')', 'tcomment#operator#Op', 'g@')
+    call s:MapOpPlug('gC' . s:i .'c', 'call tcomment#SetOption("count", '. s:i .')', 'tcomment#operator#Line', 'g@')
 endfor
 unlet s:i
 
@@ -270,6 +276,13 @@ if g:tcomment_maps
         exec 'nmap' g:tcomment_opmap_modifier g:tcomment_opleader1 .'c <Plug>TComment_gcc'
         exec 'nmap' g:tcomment_opmap_modifier g:tcomment_opleader1 .'b <Plug>TComment_gcb'
         exec 'xmap' g:tcomment_opmap_modifier g:tcomment_opleader1 .' <Plug>TComment_gc'
+    endif
+    if g:tcomment_opleader_linewise != ''
+        exec 'nmap' g:tcomment_opmap_modifier g:tcomment_opleader_linewise .' <Plug>TComment_gC'
+        for s:i in range(1, 9)
+            exec 'nmap' g:tcomment_opmap_modifier g:tcomment_opleader_linewise . s:i .'c <Plug>TComment_gC'.s:i.'c'
+        endfor
+        unlet s:i
     endif
    if g:tcomment_mapleader_uncomment_anyway != ''
         exec 'nmap' g:tcomment_map_modifier g:tcomment_mapleader_uncomment_anyway .' <Plug>TComment_Uncomment'
