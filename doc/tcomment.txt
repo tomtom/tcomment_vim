@@ -184,7 +184,7 @@ Contents~
         g:tcomment_mapleader1 ......................... |g:tcomment_mapleader1|
         g:tcomment_mapleader2 ......................... |g:tcomment_mapleader2|
         g:tcomment_opleader1 .......................... |g:tcomment_opleader1|
-        g:tcomment_opleader_linewise ................... |g:tcomment_opleader_linewise|
+        g:tcomment_opleader_linewise .................. |g:tcomment_opleader_linewise|
         g:tcomment_mapleader_uncomment_anyway ......... |g:tcomment_mapleader_uncomment_anyway|
         g:tcomment_mapleader_comment_anyway ........... |g:tcomment_mapleader_comment_anyway|
         g:tcomment_map_modifier ....................... |g:tcomment_map_modifier|
@@ -252,9 +252,9 @@ g:tcomment_opleader1           (default: 'gc')
     See |tcomment-operator|.
 
                                                     *g:tcomment_opleader_linewise*
-g:tcomment_opleader_linewise    (default: 'gC')
-    Prefix for the line-wise toggle operator. Set to an empty string to
-    disable these mappings. See |tcomment-operator|.
+g:tcomment_opleader_linewise   (default: 'gC')
+    Prefix for the line-wise toggle operator. Set to an empty string 
+    to disable these mappings. See also |tcomment-operator|.
 
                                                     *g:tcomment_mapleader_uncomment_anyway*
 g:tcomment_mapleader_uncomment_anyway (default: 'g<')

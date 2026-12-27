@@ -40,7 +40,8 @@ if !exists("g:tcomment_opleader1")
 endif
 
 if !exists("g:tcomment_opleader_linewise")
-    " See |tcomment-operator|.
+    " Prefix for the line-wise toggle operator. Set to an empty string 
+    " to disable these mappings. See also |tcomment-operator|.
     let g:tcomment_opleader_linewise = 'gC' "{{{2
 endif
 
