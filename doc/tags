@@ -42,6 +42,7 @@ g:tcomment_mapleader_comment_anyway	tcomment.txt	/*g:tcomment_mapleader_comment_
 g:tcomment_mapleader_uncomment_anyway	tcomment.txt	/*g:tcomment_mapleader_uncomment_anyway*
 g:tcomment_maps	tcomment.txt	/*g:tcomment_maps*
 g:tcomment_opleader1	tcomment.txt	/*g:tcomment_opleader1*
+g:tcomment_opleader_linewise	tcomment.txt	/*g:tcomment_opleader_linewise*
 g:tcomment_opmap_modifier	tcomment.txt	/*g:tcomment_opmap_modifier*
 g:tcomment_types	tcomment.txt	/*g:tcomment_types*
 plugin/tcomment.vim	tcomment.txt	/*plugin\/tcomment.vim*

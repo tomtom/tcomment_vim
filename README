@@ -37,7 +37,7 @@ As operator (the prefix can be customized via |g:tcomment_opleader1|):
                     (see |tcomment#Comment()|)
     gcc          :: Toggle comment for the current line
 
-Force line-wise operation:
+Force line-wise operation (customize the prefix with |g:tcomment_opleader_linewise|):
     gC{motion}   :: Toggle comments by line
     gC<Count>c{motion} :: Toggle comment by line with count argument 
                     (see |tcomment#Comment()|)

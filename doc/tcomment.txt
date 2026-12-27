@@ -40,7 +40,7 @@ As operator (the prefix can be customized via |g:tcomment_opleader1|):
                     (see |tcomment#Comment()|)
     gcc          :: Toggle comment for the current line
 
-Force line-wise operation:
+Force line-wise operation (customize the prefix with |g:tcomment_opleader_linewise|):
     gC{motion}   :: Toggle comments by line
     gC<Count>c{motion} :: Toggle comment by line with count argument 
                     (see |tcomment#Comment()|)
@@ -184,6 +184,7 @@ Contents~
         g:tcomment_mapleader1 ......................... |g:tcomment_mapleader1|
         g:tcomment_mapleader2 ......................... |g:tcomment_mapleader2|
         g:tcomment_opleader1 .......................... |g:tcomment_opleader1|
+        g:tcomment_opleader_linewise ................... |g:tcomment_opleader_linewise|
         g:tcomment_mapleader_uncomment_anyway ......... |g:tcomment_mapleader_uncomment_anyway|
         g:tcomment_mapleader_comment_anyway ........... |g:tcomment_mapleader_comment_anyway|
         g:tcomment_map_modifier ....................... |g:tcomment_map_modifier|
@@ -249,6 +250,11 @@ g:tcomment_mapleader2          (default: '<Leader>_')
                                                     *g:tcomment_opleader1*
 g:tcomment_opleader1           (default: 'gc')
     See |tcomment-operator|.
+
+                                                    *g:tcomment_opleader_linewise*
+g:tcomment_opleader_linewise    (default: 'gC')
+    Prefix for the line-wise toggle operator. Set to an empty string to
+    disable these mappings. See |tcomment-operator|.
 
                                                     *g:tcomment_mapleader_uncomment_anyway*
 g:tcomment_mapleader_uncomment_anyway (default: 'g<')
