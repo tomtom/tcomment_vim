@@ -204,9 +204,10 @@ function! tcomment#filetype#Guess(beg, end, comment_mode, filetype, ...) abort
     while n <= end
         let text = getline(n)
         let indentstring = matchstr(text, '^\s*')
-        let m = tcomment#compatibility#Strwidth(indentstring) + 1
-        " let m  = indent(n) + 1
-        let le = tcomment#compatibility#Strwidth(text) + 1
+        " NOTE: synID() and strpart() expect byte positions, i.e. a tab
+        " counts as one column.
+        let m = len(indentstring) + 1
+        let le = len(text) + 1
         Tlibtrace 'tcomment', n, m, le
         let cont = 1
         while cont && m <= le

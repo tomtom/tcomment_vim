@@ -5,17 +5,6 @@
 " @Revision:    2
 
 
-if exists('*strdisplaywidth')
-    function! tcomment#compatibility#Strwidth(text) abort "{{{3
-        return strdisplaywidth(a:text)
-    endf
-else
-    function! tcomment#compatibility#Strwidth(text) abort "{{{3
-        return len(a:text)
-    endf
-endif
-
-
 if v:version >= 703
     function! tcomment#compatibility#Strdisplaywidth(...) abort "{{{3
         return call('strdisplaywidth', a:000)
