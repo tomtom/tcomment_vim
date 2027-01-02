@@ -326,7 +326,9 @@ function! tcomment#Comment(beg, end, ...) abort
     if comment_mode =~# 'i'
         let blnum = line("'<")
         if blnum == line("'>")
-            if virtcol('.') <= indent(blnum)
+            " A full line can start with a character spanning two screen cells.
+            let whole_line = col("'<") == 1 && col("'>") > strlen(getline(blnum))
+            if whole_line || virtcol('.') <= indent(blnum)
                 let i_mode = 'G'
             else
                 let i_mode = 'I'
